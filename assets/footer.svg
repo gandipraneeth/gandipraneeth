@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" preserveAspectRatio="none" role="img" aria-label="Footer wave">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Less noise, more intention">
   <defs>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="0.5" stop-color="#818CF8"/>
-      <stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#312E81"/><stop offset="0.5" stop-color="#6366F1"/><stop offset="1" stop-color="#22D3EE"/>
     </linearGradient>
   </defs>
-  <path d="M0,64 C200,110 400,10 600,54 C800,98 1000,20 1200,64 L1200,120 L0,120 Z" fill="url(#wave)" opacity="0.85"/>
-  <path d="M0,84 C220,120 420,40 620,74 C820,108 1020,48 1200,84 L1200,120 L0,120 Z" fill="#131A3E" opacity="0.55"/>
+  <path d="M0,60 C200,10 400,110 600,60 C800,10 1000,110 1200,60 L1200,120 L0,120 Z" fill="url(#wave)" opacity="0.35">
+    <animate attributeName="d" values="M0,60 C200,10 400,110 600,60 C800,10 1000,110 1200,60 L1200,120 L0,120 Z;M0,70 C200,120 400,20 600,70 C800,120 1000,20 1200,70 L1200,120 L0,120 Z;M0,60 C200,10 400,110 600,60 C800,10 1000,110 1200,60 L1200,120 L0,120 Z" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,80 C250,40 450,115 700,80 C900,52 1050,100 1200,80 L1200,120 L0,120 Z" fill="url(#wave)" opacity="0.55"/>
+  <text x="600" y="46" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" letter-spacing="4" fill="#818CF8" text-anchor="middle">LESS NOISE · MORE INTENTION</text>
 </svg>

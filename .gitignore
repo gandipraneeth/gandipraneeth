@@ -1,0 +1,11 @@
+# Local-only working files — never publish these.
+staging/
+repo-readmes/
+assets/*.png
+README-v1.md
+REPO-POLISH-PLAN.md
+publish_profile.py
+publish_old_readmes.py
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+profile-v3-preview.png
