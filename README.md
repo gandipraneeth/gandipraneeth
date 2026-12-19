@@ -15,7 +15,7 @@
 
 ### 🌌 &nbsp;About me
 
-I build **small, thoughtful tools** — the kind that quietly give you something back: your attention, a moment of calm, or clarity about your money.
+I'm **Praneeth Gandi**, and I build **small, thoughtful tools** — the kind that quietly give you something back: your attention, a moment of calm, or clarity about your money.
 
 - 🔭 &nbsp;Currently building **[The Void Space](https://github.com/gandipraneeth/thevoidspace)** — a minimalist place to let go of worries
 - 🌿 &nbsp;Shipping calm micro-tools like **[Breath Garden](https://github.com/gandipraneeth/breath-garden)** and **[Gentle Focus](https://github.com/gandipraneeth/gentle-focus-extension)**
