@@ -74,9 +74,9 @@ Outside client work, I build **small, calm tools** for the problems software usu
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gandipraneeth/gandipraneeth/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gandipraneeth/gandipraneeth/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/gandipraneeth/gandipraneeth/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
+  <img src="./assets/snake.svg" alt="Contribution graph snake animation" width="100%" />
 </picture>
 
 </div>
