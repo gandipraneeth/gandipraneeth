@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Praneeth — building small tools for attention, calm and everyday money">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1F"/>
+      <stop offset="0.45" stop-color="#131A3E"/>
+      <stop offset="0.75" stop-color="#2B1B5E"/>
+      <stop offset="1" stop-color="#0E2A4A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A5B4FC" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="voidCore" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E0E7FF"/>
+      <stop offset="0.35" stop-color="#818CF8"/>
+      <stop offset="0.7" stop-color="#312E81" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#312E81" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <ellipse cx="180" cy="40" rx="340" ry="170" fill="url(#orb)" filter="url(#soft)"/>
+  <ellipse cx="1030" cy="330" rx="360" ry="180" fill="url(#orb)" filter="url(#soft)" opacity="0.8"/>
+
+  <!-- stars -->
+  <g fill="#E0E7FF">
+    <circle cx="90" cy="70" r="2"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="130" r="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="60" r="1.8" opacity="0.8"><animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="95" r="1.4" opacity="0.6"/>
+    <circle cx="760" cy="55" r="2" opacity="0.85"><animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="140" r="1.5" opacity="0.65"/>
+    <circle cx="1080" cy="80" r="2.2" opacity="0.9"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1140" cy="200" r="1.4" opacity="0.6"/>
+    <circle cx="330" cy="300" r="1.4" opacity="0.5"/>
+    <circle cx="70" cy="250" r="1.6" opacity="0.6"><animate attributeName="opacity" values="0.6;0.2;0.6" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="330" r="1.5" opacity="0.55"/>
+    <circle cx="700" cy="290" r="1.3" opacity="0.5"/>
+  </g>
+
+  <!-- void motif: concentric dissolving rings -->
+  <g transform="translate(975,180)">
+    <circle r="118" fill="url(#voidCore)" opacity="0.5"/>
+    <circle r="92" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <circle r="68" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 6"/>
+    <circle r="44" fill="none" stroke="#E879F9" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="2 5"/>
+    <circle r="16" fill="#E0E7FF"/>
+    <circle r="16" fill="none" stroke="#E0E7FF" stroke-opacity="0.6" stroke-width="8" opacity="0.25"/>
+    <g fill="#C7D2FE">
+      <circle cx="-120" cy="-40" r="3" opacity="0.8"/>
+      <circle cx="-95" cy="55" r="2.2" opacity="0.6"/>
+      <circle cx="105" cy="-70" r="2.6" opacity="0.7"/>
+      <circle cx="125" cy="35" r="2" opacity="0.55"/>
+      <circle cx="40" cy="115" r="2.4" opacity="0.6"/>
+      <circle cx="-45" cy="-115" r="2" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- text -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="80" y="118" font-size="21" font-weight="600" letter-spacing="5" fill="#A5B4FC">HELLO, I'M</text>
+    <text x="76" y="196" font-size="92" font-weight="800" fill="#F8FAFC">Praneeth</text>
+    <rect x="82" y="220" width="300" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="80" y="264" font-size="27" font-weight="500" fill="#C7D2FE">Building small tools for attention, calm &amp; everyday money</text>
+    <text x="80" y="300" font-size="18" fill="#94A3C8">Less noise. More intention. Software that gives you your time back.</text>
+  </g>
+
+  <!-- pills -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    <g>
+      <rect x="80" y="322" width="150" height="34" rx="17" fill="#1E293B" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="155" y="345" text-anchor="middle" fill="#E2E8F0">TypeScript</text>
+    </g>
+    <g>
+      <rect x="244" y="322" width="104" height="34" rx="17" fill="#1E293B" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="296" y="345" text-anchor="middle" fill="#E2E8F0">React</text>
+    </g>
+    <g>
+      <rect x="362" y="322" width="196" height="34" rx="17" fill="#1E293B" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="460" y="345" text-anchor="middle" fill="#E2E8F0">Chrome Extensions</text>
+    </g>
+    <g>
+      <rect x="572" y="322" width="164" height="34" rx="17" fill="#1E293B" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="654" y="345" text-anchor="middle" fill="#E2E8F0">Mindful Tech</text>
+    </g>
+  </g>
+</svg>
