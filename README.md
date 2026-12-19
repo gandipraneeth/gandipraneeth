@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner.svg" alt="Praneeth Gandi — Senior Salesforce Developer and builder of calm tools" width="100%" />
+  <img src="./assets/banner.svg" alt="Praneeth Gandi — Software Engineer and builder of calm tools" width="100%" />
 </picture>
 
 ### I build software that gives people their time back.
@@ -16,12 +16,13 @@
 
 ## About me
 
-I'm **Praneeth Gandi**, a **Senior Salesforce Developer** based in the Dallas–Plano area. By day I build on the Salesforce platform — Apex, Lightning Web Components, integrations, and Commerce Cloud work that has to be correct, fast, and maintainable under real business pressure.
+I'm **Praneeth Gandi**, a **Software Engineer** based in the Dallas–Plano area. My platform craft is Salesforce — Apex, Lightning Web Components, integrations, and Commerce Cloud work that has to be correct, fast, and maintainable under real business pressure — but the engineering underneath is the same everywhere: clean design, honest trade-offs, and software that holds up in production.
 
 Outside client work, I build **small, calm tools** for the problems software usually makes worse: fractured attention, everyday stress, and money that feels harder to understand than it should be. Everything I ship follows the same rules — **private by design** (your data stays on your device), **no noise** (no ads, no tracking, no dark patterns), and **works everywhere** (any phone, any browser).
 
-- 💼 &nbsp;**Salesforce engineering** — contract roles, open to relocation and onsite work
+- 💼 &nbsp;**Software engineering** — Salesforce platform craft; contract roles (C2C), open to relocation and onsite work
 - 🌿 &nbsp;**Currently shipping** — calm micro-tools to the Chrome Web Store and Google Play
+- 🏏 &nbsp;**After hours** — cricket, as a wicket-keeper batsman. Keeping wickets teaches the same lessons as good engineering: watch everything, react late but decisively, and stay calm when the pressure spikes
 - 🧭 &nbsp;**Guiding principle** — *less noise, more intention*
 
 > *“Software should lower your heart rate, not raise it.”*
@@ -96,7 +97,7 @@ Outside client work, I build **small, calm tools** for the problems software usu
 
 - 🌐 &nbsp;Website: **[gandipraneeth.github.io](https://gandipraneeth.github.io/)**
 - 💬 &nbsp;Found a bug or have an idea? Open an issue on the project — I read every one
-- 💼 &nbsp;Recruiters: I'm a Senior Salesforce Developer open to contract roles (C2C), relocation, and onsite work — my project work above is the fastest way to see how I build
+- 💼 &nbsp;Recruiters: I'm a Software Engineer with deep Salesforce platform experience, open to contract roles (C2C), relocation, and onsite work — my project work above is the fastest way to see how I build
 
 <div align="center">
 
